@@ -12,3 +12,13 @@ Practical engineering handbooks with step-by-step projects, complete code, and o
 8. [10 Terraform Projects for Your Portfolio](8.%20Terraform-Portfolio-Projects/)
 
 9. [10 Real-World DevOps Projects You Can Build and Add to GitHub](9.%20Real-World-DevOps-Projects/)
+
+## Practical projects
+
+Follow the selected projects on [VERIQTA PRESS](https://www.veriqtapress.com/roadmaps/devops-engineer/#projects). Their supporting files are available in [Practical Projects](https://github.com/VERIQTA-PRESS-BOOKS/Practical-Projects).
+
+- [Investigate a Cloud Cost Increase](https://www.veriqtapress.com/projects/work/cloud-cost-investigation/)
+- [Reconstruct an Incident Timeline](https://www.veriqtapress.com/projects/work/incident-timeline/)
+- [Evaluate a Canary Release](https://www.veriqtapress.com/projects/work/canary-release-policy/)
+
+The handbooks above provide wider background. Each linked project has its own prerequisites, steps, code and checks.
